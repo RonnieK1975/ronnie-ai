@@ -1,0 +1,6 @@
+print("================================")
+print("          RONNIE AI 1.0")
+print("================================")
+print("Hallo Ronnie!")
+print("Jouw persoonlijke AI-assistent.")
+print("Ik ben klaar om je te helpen!")
